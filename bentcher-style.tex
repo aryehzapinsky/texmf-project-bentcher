@@ -4,8 +4,37 @@
     script=hebr
 ]
 \definefontfamily[hebrew] [rm] [notosanshebrew] [features=minimal]
-\setupbodyfont[hebrew, 12pt]
+% \setupbodyfont[hebrew, 12pt]
 \setupalign[r2l]
 \setupdirections[bidi=on]
+
+
+% \definedfont[name:firago] 
+% \loadmapfile [firagomedium]
+% \definefont [ContextLogo] [name:firagomedium at 72pt]
+% \definefontfamily [mainface] [rm] [FiraGO] [tf=file:firagoregular]
+% \definefontsynonym [firago]   [file:FiraGO-Medium.otf]    [features=minimal]
+% \definefontfamily[hebrew3] [rm] [firago-medium] [tf=file:FiraGO-Regular.ttf]
+% \definefontfamily[hebrew3] [ss] [firago-medium] [features=minimal]
+% \definefontfamily[hebrew3] [mm] [firago-medium] [features=minimal]
+% \enableregime[utf]
+% \enabletrackers[fonts.missing]
+% \definedfont[file:FiraGO-Medium.otf]
+\starttypescript [serif] [nimbus]
+  \definefontsynonym [Serif]             [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifBold]         [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifItalic]       [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifSlanted]      [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifBoldItalic]   [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifBoldSlanted]  [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+  \definefontsynonym [SerifCaps]         [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+\stoptypescript
+
+\definetypeface [nimbus]  [rm]  [serif] [nimbus]
+\definetypeface [nimbus]  [ss]  [serif] [nimbus]
+% \usetypescript[nimbus][uc]
+
+\setupbodyfont[nimbus, rm, 12pt]
+
 
 \stopenvironment

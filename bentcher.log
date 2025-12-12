@@ -15,8 +15,26 @@ fonts           > preloading modern (math)
 fonts           > 'fallback modern mm 12pt' is loaded
 fonts           > preloading modern (mono)
 fonts           > 'fallback modern tt 12pt' is loaded
+fonts           > defining > font 'FiraGO-Regular', feature 'locl', script 'cyrl', no language 'dflt'
+fonts           > defining > font 'FiraGO-Regular', feature 'locl', script 'hebr', no language 'dflt'
+fonts           > defining > font 'FiraGO-Regular', feature 'locl', script 'latn', no language 'dflt'
+fonts           > defining > font 'FiraGO-Regular', feature 'ccmp', script 'hebr', no language 'dflt'
+fonts           > defining > font 'FiraGO-Regular', feature 'jalt', script 'hebr', no language 'dflt'
 close source    > level 2, order 3, name 'bentcher-style.tex'
 open source     > level 2, order 4, name 'birkat_hamazon.tex'
+modules         > using user prefixed file 's-layout-show'
+modules         > 's-layout-show' is loaded
+open source     > level 3, order 5, name '/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/modules/mkxl/s-layout-show.mkxl'
+loading         > ConTeXt Page Macros / Runtime Macros
+resolvers       > lua > loading file '/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/page-run.lua' succeeded
+close source    > level 3, order 5, name '/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/modules/mkxl/s-layout-show.mkxl'
+metapost        > initializing instance 'metafun:1' using format 'metafun' and method 'double'
+metapost        > loading 'metafun' as '/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/metafun.mpxl' using method 'double'
+metapost        > initializing number mode 'double'
+metapost        > trace > This is MPLIB for LuaMetaTeX, version 3.15, running in double mode.
+metapost        > trace > 
+metapost        > trace > loading metafun for lmtx, including the plain 1.004 base definitions
+metapost        > trace > 
 system          > '1.1.1' arranged at '1'
 system          > '2.2.2' arranged at '2'
 pages           > flushing realpage 2, userpage 2, subpage 2
@@ -26,15 +44,11 @@ pages           > flushing realpage 4, userpage 4, subpage 4
 system          > '5.5.5' arranged at '1'
 system          > '6.6.6' arranged at '2'
 pages           > flushing realpage 6, userpage 6, subpage 6
-pack quality    > overfull hbox at line 144 - 145 in file 'birkat_hamazon.tex': הָרַחֲמָן הוּא יְבָרֵךְ אוֹתִי )וְאֶת־אִשְׁתִּי/בַּעֲלִי וְאֶת־זַרְעִי( וְאֶת־כָּל־אֲשֶׁר (5.2394pt)
 system          > '7.7.7' arranged at '1'
+close source    > level 2, order 5, name 'birkat_hamazon.tex'
 system          > '8.8.8' arranged at '2'
 pages           > flushing realpage 8, userpage 8, subpage 8
-close source    > level 2, order 4, name 'birkat_hamazon.tex'
-system          > '9.9.9' arranged at '1'
-system          > '10.10.10' arranged at '2'
-pages           > flushing realpage 10, userpage 10, subpage 10
-close source    > level 1, order 4, name './bentcher.tex'
+close source    > level 1, order 5, name './bentcher.tex'
 backend         > xmp > using file '/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/lpdf-pdx.xml'
 system          > start used files
 system          > text: bentcher
@@ -49,19 +63,44 @@ system          >    5: filename=/workspaces/context_lmtx/context_2/build_from_c
 system          >    6: filename=bentcher-style.tex format=tex foundname=bentcher-style.tex fullname=/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-project/bentcher-style.tex usedmethod=direct
 system          >    7: filename=context-libraries.tma filetype=lua foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkxl/context-libraries.tma fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkxl/context-libraries.tma usedmethod=database
 system          >    8: filename=lm.lfg filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/lm.lfg fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/lm.lfg usedmethod=database
-system          >    9: filename=AnotherNotoSansHebrew-Regular.otf filetype=otf format=otf foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-fonts/AnotherNotoSansHebrew-Regular.otf fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-fonts/AnotherNotoSansHebrew-Regular.otf usedmethod=otherwise
+system          >    9: filename=/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf format=ttf foundname=/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf fullname=/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf usedmethod=direct
 system          >   10: filename=latinmodern-math.otf filetype=otf format=otf foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf/fonts/data/gust/lm/latinmodern-math.otf fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf/fonts/data/gust/lm/latinmodern-math.otf usedmethod=database
 system          >   11: filename=modern-math.lfg filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/modern-math.lfg fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/modern-math.lfg usedmethod=database
 system          >   12: filename=common-math.lfg filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/common-math.lfg fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/fonts/mkiv/common-math.lfg usedmethod=database
 system          >   13: filename=latinmodernmathcompanion-regular.otf filetype=otf format=otf foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf/fonts/data/cms/companion/LatinModernMathCompanion-Regular.otf fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf/fonts/data/cms/companion/LatinModernMathCompanion-Regular.otf usedmethod=database
 system          >   14: filename=birkat_hamazon.tex format=tex foundname=birkat_hamazon.tex fullname=/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-project/birkat_hamazon.tex usedmethod=direct
-system          >   15: filename=lpdf-pdx.xml filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/lpdf-pdx.xml fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/lpdf-pdx.xml usedmethod=database
+system          >   15: filename=s-layout-show.mkxl filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/modules/mkxl/s-layout-show.mkxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/modules/mkxl/s-layout-show.mkxl usedmethod=database
+system          >   16: filename=page-run.lua filetype=tex format=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/page-run.lua fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/page-run.lua usedmethod=database
+system          >   17: filename=metafun.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/metafun.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/metafun.mpxl usedmethod=database
+system          >   18: filename=mp-base.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-base.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-base.mpxl usedmethod=database
+system          >   19: filename=mp-tool.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-tool.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-tool.mpxl usedmethod=database
+system          >   20: filename=mp-luas.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-luas.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-luas.mpxl usedmethod=database
+system          >   21: filename=mp-mlib.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-mlib.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-mlib.mpxl usedmethod=database
+system          >   22: filename=mp-math.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-math.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-math.mpxl usedmethod=database
+system          >   23: filename=mp-cont.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-cont.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-cont.mpxl usedmethod=database
+system          >   24: filename=mp-page.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-page.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-page.mpxl usedmethod=database
+system          >   25: filename=mp-butt.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-butt.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-butt.mpxl usedmethod=database
+system          >   26: filename=mp-shap.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-shap.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-shap.mpxl usedmethod=database
+system          >   27: filename=mp-grph.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-grph.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-grph.mpxl usedmethod=database
+system          >   28: filename=mp-grid.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-grid.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-grid.mpxl usedmethod=database
+system          >   29: filename=mp-form.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-form.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-form.mpxl usedmethod=database
+system          >   30: filename=mp-figs.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-figs.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-figs.mpxl usedmethod=database
+system          >   31: filename=mp-func.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-func.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-func.mpxl usedmethod=database
+system          >   32: filename=mp-node.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-node.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-node.mpxl usedmethod=database
+system          >   33: filename=mp-apos.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-apos.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-apos.mpxl usedmethod=database
+system          >   34: filename=mp-abck.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-abck.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-abck.mpxl usedmethod=database
+system          >   35: filename=mp-asnc.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-asnc.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-asnc.mpxl usedmethod=database
+system          >   36: filename=mp-blob.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-blob.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-blob.mpxl usedmethod=database
+system          >   37: filename=mp-lmtx.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-lmtx.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-lmtx.mpxl usedmethod=database
+system          >   38: filename=mp-text.mpxl filetype=mp foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-text.mpxl fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/metapost/context/base/mpxl/mp-text.mpxl usedmethod=database
+system          >   39: filename=AnotherNotoSansHebrew-Regular.otf filetype=otf format=otf foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-fonts/AnotherNotoSansHebrew-Regular.otf fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-fonts/AnotherNotoSansHebrew-Regular.otf usedmethod=otherwise
+system          >   40: filename=lpdf-pdx.xml filetype=tex foundname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/lpdf-pdx.xml fullname=/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-context/tex/context/base/mkiv/lpdf-pdx.xml usedmethod=database
 system          > stop used files
 system          > start commandline options
-system          >   currentrun="1"
+system          >   currentrun="2"
 system          >   fulljobname="./bentcher.tex"
 system          >   input="./bentcher.tex"
-system          >   kindofrun="1"
+system          >   kindofrun="2"
 system          >   maxnofruns="9"
 system          >   texmfbinpath="/workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-linux-aarch64/bin"
 system          > stop commandline options
@@ -69,6 +108,7 @@ system          > start commandline files
 system          >    1: ./bentcher.tex
 system          > stop commandline files
 modules         > start used modules
+modules         >   loaded : *-s-layout-show
 modules         > stop used modules
 system          > 
 system          > status after finishing run
@@ -81,78 +121,83 @@ system          >   min     150000   10000000     150000     150000   10000000  
 system          >   set     500000   10000000     250000     250000   50000000   10000000   10000000     100000       2000      10000     100000     500000     100000        250        250        250         10
 system          >   stp     100000    1000000     100000     100000    5000000    1000000    1000000      10000        250       1000      10000      10000        250        250         50         25         10
 system          > 
-system          >   mem     150000    1022991     150000              10000000    2000000    1000000      10000        500       1000      20000      10000        250        250         50         25         10
+system          >   mem     150000    1031089     150000              10000000    2000000    1000000      10000        500       1000      20000      10000        250        250         50         25         10
 system          >   itm         16          1         16                     9          8          1         32         32         80          4         16          8          8         28         56         80
-system          >   ext          0          0          0          0       1032          0          0          0          0          0          0          0    2463936         96          0          0          0
-system          >   all    2400000    1022991    2400000          1   90001032   16000000    1000000     320000      16000      80000      80000     160000    2465936       2096       1400       1400        800
+system          >   ext          0          0          0          0       1032          0          0          0          0          0          0          0    3728988         96          0          0          0
+system          >   all    2400000    1031089    2400000          1   90001032   16000000    1000000     320000      16000      80000      80000     160000    3730988       2096       1400       1400        800
 system          > 
 system          >   ini    2149739    1009924          0      52570          0     580598                                                                                       0                                 
-system          >   ptr      53115                  7893      53098                568888          0          0          0          0          0          0          7          0          0         11          0
-system          >   top      53116                938218     262146      45161     588065       1684         36          8         12         35        220        250        250         50         25         10
+system          >   ptr      53450                  7961      53433                567057          0          0          0          0          0          0          9          0          0         11          0
+system          >   top      53451                938218     262146      54629     595142       1685         42          9         18         40        364        250        250         50         25         10
 system          >   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 system          > 
 system          >   current input type    : initial
 system          > 
-system          >   approximate memory    : 118830487 (113 MB)
+system          >   approximate memory    : 120246997 (114 MB)
 system          > 
-system          >   expansion depth       : min: 10000, max: 1000000, set: 10000, top: 6
+system          >   expansion depth       : min: 10000, max: 1000000, set: 10000, top: 5
 system          > 
 system          >   luabytecode registers : 1032
 system          >   luabytecode bytes     : 16528 (0 MB)
-system          >   luastate bytes now    : 50888479 (48 MB)
-system          >   luastate bytes max    : 50888479 (48 MB)
+system          >   luastate bytes now    : 64992318 (61 MB)
+system          >   luastate bytes max    : 64992318 (61 MB)
 system          > 
-system          >   file callbacks        : 255
-system          >   saved callbacks       : 708
-system          >   direct callbacks      : 3
-system          >   function callbacks    : 892
-system          >   value callbacks       : 334
+system          >   file callbacks        : 621
+system          >   saved callbacks       : 697
+system          >   direct callbacks      : 4
+system          >   function callbacks    : 1385
+system          >   value callbacks       : 540
 system          >   message callbacks     : 0
 system          >   bytecode callbacks    : 638
 system          > 
-system          >   mp instances          : 0
+system          >   mp instances          : 1
 system          >   mp estimated memory   : 0 (0 MB)
-system          >   mp file callbacks     : 0
+system          >   mp file callbacks     : 15219
 system          >   mp text callbacks     : 0
-system          >   mp script callbacks   : 0
-system          >   mp log callbacks      : 0
+system          >   mp script callbacks   : 414
+system          >   mp log callbacks      : 20
 system          > 
-system          >   total callbacks       : 2830
-system          >   mp total callbacks    : 0
+system          >   total callbacks       : 3885
+system          >   mp total callbacks    : 15653
 system          >   backend callbacks     : 0
 system          > 
 system          >   linebreak statistics  : context      calls     first    second     final  passonly   subpass
 system          > 
-system          >   linebreak statistics  : normal         110       110         0        31         0         0
-system          >   linebreak statistics  : vbox            30        30         0         0         0         0
+system          >   linebreak statistics  : normal          99        99         0        25         0         0
+system          >   linebreak statistics  : vbox            26        26         0         0         0         0
 system          > 
-system          >   linebreak statistics  :                140       140         0        31         0         0
+system          >   linebreak statistics  :                125       125         0        25         0         0
 system          > 
-system          >   hyphenation state     : checked          80
-system          >   hyphenation state     : lists            80
-system          >   hyphenation state     : nothing          80
+system          >   hyphenation state     : checked          99
+system          >   hyphenation state     : hyphenated       12
+system          >   hyphenation state     : lists            99
+system          >   hyphenation state     : nothing          87
+system          >   hyphenation state     : words            20
 system          > 
 mkxl run stats  > used config file: selfautoparent:/texmf/web2c/texmfcnf.lua
 mkxl run stats  > used cache path: /workspaces/context_lmtx/context_2/build_from_cmake/context_from_scratch/tex/texmf-cache/luametatex-cache/context/5fe67e0bfe781ce0dde776fb1556f32e
-mkxl run stats  > resource resolver: loadtime 0.003 seconds, 0 scans with scantime 0.000 seconds, 0 shared scans, 15 found files, scanned paths: <none>
-mkxl run stats  > stored bytecode data: 532 modules (0.074 sec), 106 tables (0.005 sec), 638 chunks (0.079 sec)
+mkxl run stats  > resource resolver: loadtime 0.002 seconds, 0 scans with scantime 0.000 seconds, 0 shared scans, 40 found files, scanned paths: <none>
+mkxl run stats  > stored bytecode data: 532 modules (0.071 sec), 106 tables (0.004 sec), 638 chunks (0.075 sec)
 mkxl run stats  > traced context lua functions: maxstack: 1890, freed: 2, unreachable: 1888
-mkxl run stats  > cleaned up reserved nodes: 76 nodes, 7 lists of 445
-mkxl run stats  > node memory usage: 13 attribute, 5 attributelist, 6 fontspec, 1 glue, 135 gluespec, 1 kern, 661 mathspec, 2 penalty, 37 specification, 2 temp
-mkxl run stats  > node list callback tasks: 17 unique task lists, 11 instances (re)created, 693 calls
+mkxl run stats  > cleaned up reserved nodes: 80 nodes, 8 lists of 446
+mkxl run stats  > node memory usage: 13 attribute, 5 attributelist, 8 fontspec, 1 glue, 135 gluespec, 1 kern, 661 mathspec, 2 penalty, 37 specification, 2 temp
+mkxl run stats  > node list callback tasks: 17 unique task lists, 10 instances (re)created, 673 calls
 mkxl run stats  > used backend: pdf
 mkxl run stats  > randomizer: resumed with value 0.72684441974009972
 mkxl run stats  > jobdata time: 0.001 seconds saving, 0.000 seconds loading
-mkxl run stats  > callbacks: file: 255, saved: 708, direct: 3, function: 892, value: 334, message: 0, bytecode: 638, late 0, total: 2830 (283 per page)
+mkxl run stats  > callbacks: file: 621, saved: 697, direct: 4, function: 1385, value: 540, message: 0, bytecode: 638, late 0, total: 3885 (486 per page)
+mkxl run stats  > loaded tex modules: 1 requested, all found (*-s-layout-show)
 mkxl run stats  > loaded patterns: en::1, load time: 0.000
-mkxl run stats  > loaded fonts: 3 files: anothernotosanshebrew-regular.otf, latinmodernmathcompanion-regular.otf, latinmodern-math.otf
-mkxl run stats  > font engine: otf 3.145, afm 1.541, tfm 1.000, 5 instances, 2 shared in backend, 2 common vectors, 0 common hashes, load time 0.043 seconds 
-mkxl run stats  > math tweaking time: 0.014 seconds, 6 math goodie tables
-mkxl run stats  > font embedding time: 0.001 seconds, 1 fonts
-mkxl run stats  > result saved in file: bentcher.pdf, compresslevel 1, objectcompresslevel 3, 19 streams, 0 uncompressed, 12 compressed, 7 not compressed, threshold 40
-mkxl run stats  > positions: 4 collected, 0 deltas, 0 shared partials, 0 partial entries
+mkxl run stats  > loaded fonts: 4 files: anothernotosanshebrew-regular.otf, latinmodernmathcompanion-regular.otf, latinmodern-math.otf, firago-regular.ttf
+mkxl run stats  > font engine: otf 3.145, afm 1.541, tfm 1.000, 7 instances, 2 shared in backend, 2 common vectors, 0 common hashes, load time 0.088 seconds 
+mkxl run stats  > metapost: 0.000 seconds, loading: 0.015, execution: 0.000, n: 3, average: 0.005, instances: 1, luacalls: 15653 (file: 15219, text: 0, script: 414, log: 20), memory: 0.000 M
+mkxl run stats  > math tweaking time: 0.015 seconds, 6 math goodie tables
+mkxl run stats  > page group warning: transparencies are used but no pagecolormodel is set
+mkxl run stats  > font embedding time: 0.002 seconds, 2 fonts
+mkxl run stats  > result saved in file: bentcher.pdf, compresslevel 1, objectcompresslevel 3, 19 streams, 0 uncompressed, 14 compressed, 5 not compressed, threshold 40
+mkxl run stats  > positions: 88 collected, 69 deltas, 83 shared partials, 3 partial entries
 mkxl run stats  > used platform: linux, type: unix, binary subtree: texmf-linux-aarch64
 mkxl run stats  > used engine: luametatex version: 2.11.08, functionality level: 20251122, format id: 725, compiler: gcc
-mkxl run stats  > tex properties: 938218 hash slots used of 2097152, 53098 control sequences, approximate memory usage: 113 MB
-mkxl run stats  > lua properties: engine: lua 5.5, format 3, used memory: 51 MB, ctx: 48 MB, max: 48 MB, symbol mask: utf (τεχ)
-mkxl run stats  > runtime: 0.209 seconds, 10 processed pages, 10 shipped pages, 47.853 pages/second
+mkxl run stats  > tex properties: 938218 hash slots used of 2097152, 53433 control sequences, approximate memory usage: 114 MB
+mkxl run stats  > lua properties: engine: lua 5.5, format 3, used memory: 64 MB, ctx: 62 MB, max: 62 MB, symbol mask: utf (τεχ)
+mkxl run stats  > runtime: 0.311 seconds, 8 processed pages, 8 shipped pages, 25.761 pages/second
