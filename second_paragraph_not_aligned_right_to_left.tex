@@ -1,0 +1,64 @@
+\definefontfeature[minimal][default][
+    script=hebr
+]
+
+\starttypescript [serif] [hebrew]
+  \definefontsynonym [Serif]             [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+\stoptypescript
+
+\definetypeface [hebrew]  [rm]  [serif] [hebrew]
+\definetypeface [hebrew]  [ss]  [serif] [hebrew]
+
+\setupbodyfont[hebrew, 20pt]
+\setupalign[r2l]
+\setupdirections[bidi=global, method=unicode]
+
+\defineframed[Zimmun][width=\textwidth,align={flushleft,nothyphenated,verytolerant,r2l}, frame=off]
+
+\defineparagraphs[SubZimmun][n=2,before={\blank},after={},direction=reverse]
+\setupparagraphs[SubZimmun][1][width=.2\textwidth,align=middle]
+
+\define[1]\instructionalText{{\switchtobodyfont[hebrew,8pt]#1}}
+\enabletrackers["typesetters"]
+% \showdirections
+
+\starttext
+\Zimmun
+{
+%   \showdirections
+\setupalign[righttoleft]
+% \showdirections
+שלושה שאכלו כאחד חייבין בזימון, וכך מזמנין: 
+\startSubZimmun
+% \showdirections
+\instructionalText{
+המזמן אומר: 
+}
+\SubZimmun
+רַבּוֹתַי נְבָרֵךְ: 
+\stopSubZimmun
+
+\startSubZimmun
+\instructionalText{
+המסובים עונים: 
+}
+\SubZimmun
+% \showdirections
+יְהִי שֵׁם יְהֹוָה מְבֹרָךְ מֵעַתָּה וְעַד־עוֹלָם: 
+\stopSubZimmun
+
+\startSubZimmun
+\instructionalText{
+וממשיך: 
+}
+\SubZimmun
+בִּרְשׁוּת מָרָנָן וְרַבָּנָן וְרַבּוֹתַי נְבָרֵךְ (בעשרה אֱלֺהֵֽינוּ) שֶׁאָכַֽלְנוּ מִשֶּׁלּוֹ: 
+\stopSubZimmun
+}
+
+\instructionalText{
+המסובים עונים: 
+}
+בָּרוּךְ (בעשרה אֱלֺהֵֽינוּ) שֶֽׁאָכַֽלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִֽינוּ: 
+
+\stoptext
