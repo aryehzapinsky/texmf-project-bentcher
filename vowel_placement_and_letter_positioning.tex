@@ -1,0 +1,53 @@
+\definefontfeature[minimal][hebrew]
+
+\starttypescript [serif] [hebrew]
+  \definefontsynonym [Serif]             [file:/workspaces/context_lmtx/context_2/build_from_cmake_2/context_from_scratch/tex/texmf-fonts/firago/FiraGO-Regular.ttf][features=minimal]
+\stoptypescript
+
+\definetypeface [hebrew]  [rm]  [serif] [hebrew]
+\definetypeface [hebrew]  [ss]  [serif] [hebrew]
+
+\setupbodyfont[hebrew, 20pt]
+\setupalign[r2l]
+\setupdirections[bidi=global, method=unicode]
+
+\setupinitial[n=2,m=2]
+
+\starttext
+
+\placeinitial
+חַי ה' וּבָרוּךְ צוּרִי
+בַּה' תִּתְהַלֵּל נַפְשִׁי
+כִּי ה' יָאִיר נֵרִי
+בְּהִלּוֹ נֵרוֹ עֲלֵי רֹאשִׁי
+בַּה' תִּתְהַלֵּל נַפְשִׁי
+כִּי ה' יָאִיר נֵרִי
+בְּהִלּוֹ נֵרוֹ עֲלֵי רֹאשִׁי
+חַי ה' וּבָרוּךְ צוּרִי
+בַּה' תִּתְהַלֵּל נַפְשִׁי
+כִּי ה' יָאִיר נֵרִי
+בְּהִלּוֹ נֵרוֹ עֲלֵי רֹאשִׁי
+
+\blank
+
+\def\hangingCharacter#1{%
+\setMPtext{hebrew_letter}{#1}
+\startuseMPgraphic{letter_w}
+    picture q;
+    q := outlinetext(\MPstring{hebrew_letter}) scaled 3;
+    for i within q:
+        j := j + 1;
+        draw pathpart i withpen pencircle scaled 2;
+    endfor;
+\stopuseMPgraphic
+\useMPgraphic{letter_w}
+}
+
+\starthanging[left]{\hangingCharacter{חַ}}
+י ה' וּבָרוּךְ צוּרִי
+בַּה' תִּתְהַלֵּל נַפְשִׁי
+כִּי ה' יָאִיר נֵרִי
+בְּהִלּוֹ נֵרוֹ עֲלֵי רֹאשִׁי
+\stophanging
+
+\stoptext
